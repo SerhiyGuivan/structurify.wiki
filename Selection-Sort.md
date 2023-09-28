@@ -31,18 +31,13 @@ const sortedArray: number[] = selectionSort(unsortedArray);
 console.log(sortedArray); // Output: [11, 12, 22, 25, 64]
 ```
 
-1. In this TypeScript implementation of Selection Sort:
+In this TypeScript implementation of Selection Sort:
 
 1. We define a function selectionSort that takes an array of numbers as its parameter.
-
 1. We iterate through the array using two nested loops. The outer loop (i) iterates through the array from the first element to the second-to-last element, and the inner loop (j) iterates from the element after i to the last element.
-
 1. In the inner loop, we find the index of the minimum element in the unsorted part of the array.
-
 1. We swap the minimum element with the element at the current i index in the outer loop, effectively moving the smallest element to its correct position in the sorted part of the array.
-
 1. We repeat this process until the entire array is sorted.
-
 1. Finally, we return the sorted array.
 
 ### Performance summary
