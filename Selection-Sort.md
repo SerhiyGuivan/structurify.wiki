@@ -1,5 +1,7 @@
 **Selection Sort** is a simple sorting algorithm that works by repeatedly selecting the minimum element from an unsorted part of the array and putting it at the beginning. 
 
+![selection-step-by-step](https://github.com/SerhiyGuivan/study/assets/15158417/985905af-b293-4ff4-8c10-95910a4bdc81)
+
 Here's how you can implement Selection Sort in TypeScript:
 
 ```ts
