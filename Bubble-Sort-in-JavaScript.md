@@ -1,59 +1,81 @@
 **Bubble Sort** is a straighthood, easy to understand *sorting algorithm*. It works by looping through an array and comparing neighbouring elements, then swapping them if they are in the wrong order. In this fashion, the largest number *“bubbles”* to the top. This is repeated until the array is sorted.
 
-## Bubble sort step-by-step
-
 ![bubble-step-by-step](https://github.com/SerhiyGuivan/study/assets/15158417/341e7a07-68eb-4cf2-9bc9-e8f2cb29a038)
 
-1. Start at the beginning of the array.
-1. Is the adjacent element to the right less? If so, swap.
-1. Move up to next element.
-1. Repeat steps 2-3 until array is sorted.
+### Non-Optimized Bubble Sort:
 
-## JavaScript implementation
+The non-optimized bubble sort algorithm works by repeatedly iterating through the array and comparing adjacent elements. If they are out of order, it swaps them. This process continues until no more swaps are needed.
 
-### Simple, unoptimized solution
+Here are the steps:
 
-```js
-function bubbleSort(arr) {
-  for (let i = arr.length - 1; i > 0; i--) {
-    for (let j = 0; j < i; j++) {
+1. Start with an unsorted array.
+1. Initialize a variable n with the length of the array.
+1. Perform the following steps for n-1 passes:
+   1. For each pass, iterate through the array from the beginning to the end.
+   1. Compare adjacent elements.
+   1. If an element is greater than the element immediately to its right, swap them.
+1. After each pass, the largest unsorted element will "bubble up" to the end of the array.
+1. Repeat steps 3 and 4 until no more swaps are made during a pass.
+1. The array is now sorted.
+1. Here is the TypeScript code for the non-optimized version:
+
+```ts
+function bubbleSortNonOptimized(arr: number[]): number[] {
+  const n = arr.length;
+
+  for (let i = 0; i < n - 1; i++) {
+    for (let j = 0; j < n - i - 1; j++) {
       if (arr[j] > arr[j + 1]) {
-        // SWAP
-        [arr[j], arr[j + 1]] = [arr[j + 1], arr[j]]
+        // Swap elements
+        [arr[j], arr[j + 1]] = [arr[j + 1], arr[j]];
       }
     }
   }
-  return arr
+
+  return arr;
 }
-
-bubbleSort([2, 3, 1, 2]) // [1, 2, 2, 3]
 ```
+### Optimized Bubble Sort:
 
-### Optimized Bubble Sort
+The optimized bubble sort algorithm is similar to the non-optimized version, but it includes a check after each pass to determine if any swaps were made. If no swaps were made during a pass, it means the array is already sorted, and the algorithm terminates early.
 
-```js
-function bubbleSort(arr) {
-  let noSwaps
-  for (let i = arr.length - 1; i > 0; i--) {
-    noSwaps = true
-    for (let j = 0; j < i; j++) {
-      if (arr[j] > arr[j + 1]) {
-        // SWAP
-        ;[arr[j], arr[j + 1]] = [arr[j + 1], arr[j]]
-        noSwaps = false
+Here are the steps:
+
+1. Start with an unsorted array.
+1. Initialize a variable n with the length of the array.
+1. Initialize a boolean variable swapped to true.
+1. Perform the following steps while swapped is true:
+   1. Set swapped to false.
+   1. For each pass, iterate through the array from the beginning to the end.
+   1. Compare adjacent elements.
+   1. If an element is greater than the element immediately to its right, swap them and set swapped to true.
+1. After each pass, the largest unsorted element will "bubble up" to the end of the array.
+1. Repeat steps 4 and 5 until no more swaps are made during a pass.
+1. The array is now sorted.
+
+Here is the TypeScript code for the optimized version:
+
+```ts
+function bubbleSortOptimized(arr: number[]): number[] {
+  const n = arr.length;
+  let swapped: boolean;
+
+  do {
+    swapped = false;
+    for (let i = 0; i < n - 1; i++) {
+      if (arr[i] > arr[i + 1]) {
+        // Swap elements
+        [arr[i], arr[i + 1]] = [arr[i + 1], arr[i]];
+        swapped = true;
       }
     }
-    if (noSwaps) break
-  }
-  return arr
-}
+  } while (swapped);
 
-bubbleSort([2, 3, 1, 2]) // [1, 2, 2, 3]
+  return arr;
+}
 ```
 
-In the above solution, if there are no swaps during the inner loop, then it means that the array is sorted and we can break out of the outer loop; the sorted array is then returned.
-
-## Performance summary
+### Performance summary
 
 | Title                         | Value      |
 |-------------------------------|------------|
@@ -65,5 +87,4 @@ In the above solution, if there are no swaps during the inner loop, then it mean
 | **Stability?**                | Stable     | 
 | **Comparison Sort?**          | Comparison |
 
-There are usually always better options than **Bubble Sort**. For small arrays, or almost sorted arrays, *Insertion Sort* is usually better.
-For large arrays, *Merge Sort* or *Quick Sort* will be much better.
+In summary, bubble sort is a straightforward but inefficient sorting algorithm that is useful primarily for educational purposes or for sorting small lists where its simplicity might outweigh its performance drawbacks. For practical applications, it is generally better to use more efficient sorting algorithms.
