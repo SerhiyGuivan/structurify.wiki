@@ -20,6 +20,8 @@ Constant time complexity (O(1)) means that the algorithm's running time or resou
 
 ### Logarithmic Time Complexity (O(log n)):
 
+In algorithms with logarithmic time complexity, the time it takes to solve a problem grows slowly as the size of the input (n) increases. Specifically, it grows logarithmically, typically with a base of 2. This means that as you double the size of the input, the number of operations or iterations required doesn't double; it only increases by a constant amount.
+
 ```ts
 // Example of O(log n) complexity (Binary Search)
 function binarySearch(arr: number[], target: number): number | null {
@@ -39,7 +41,16 @@ function binarySearch(arr: number[], target: number): number | null {
     return null;
 }
 ```
+
 Binary search is a classic example of O(log n) complexity. It efficiently finds the position of a target element in a sorted array by repeatedly dividing the search space in half.
+
+Here's a visual representation:
+
+* If arr has 16 elements, binary search may take at most 4 iterations.
+* If arr has 32 elements, it may take at most 5 iterations.
+* If arr has 64 elements, it may take at most 6 iterations.
+
+As you can see, the number of iterations doesn't grow linearly with the size of the input; it grows logarithmically.
 
 ### Linear Time Complexity (O(n)):
 
