@@ -1,6 +1,6 @@
 Sorting algorithms are algorithms used to rearrange a collection of items or elements in a specific order. The goal of sorting is to organize the elements in a way that makes it easier to search for specific items or to facilitate other operations that require elements to be in a particular order, such as binary search or displaying data in a human-readable format.
 
-![image](https://github.com/SerhiyGuivan/study/assets/15158417/7ca89044-98e1-42c4-80a3-344791380bc8)
+<img src="https://github.com/SerhiyGuivan/study/assets/15158417/7ca89044-98e1-42c4-80a3-344791380bc8" width="600"/>
 
 There are several sorting algorithms that can be implemented in TypeScript, each with its own advantages and disadvantages in terms of time complexity and space complexity. Some of the commonly used sorting algorithms in TypeScript include:
 
