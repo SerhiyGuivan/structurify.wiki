@@ -14,7 +14,9 @@ function printFirstElement(arr: number[]): void {
     console.log(arr[0]);
 }
 ```
-The **printFirstElement** function prints the first element of an array. Regardless of how large the array is, it always takes a constant amount of time to access and print the first element.
+The **printFirstElement** function has a constant time complexity of O(1) because it performs a single operation (accessing and printing the first element of the array) regardless of the size of the input array. In other words, the time it takes to execute this function does not depend on the size of the input array; it always takes the same amount of time to access and print the first element.
+
+Constant time complexity (O(1)) means that the algorithm's running time or resource usage remains constant, regardless of the input size. In this case, the input array's size could be 1 element, 10 elements, or 1,000 elements, and the function will still perform a single operation to access and print the first element, taking the same amount of time in each case.
 
 ### Logarithmic Time Complexity (O(log n)):
 
