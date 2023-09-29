@@ -44,7 +44,7 @@ Here's how the algorithm works:
 1. Repeat the process for the remaining unsorted elements until the entire array is sorted.
 
 
-## Performance summary
+### Performance summary
 
 | Title                         | Value      |
 |-------------------------------|------------|
