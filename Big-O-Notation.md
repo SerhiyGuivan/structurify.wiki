@@ -54,19 +54,23 @@ As you can see, the number of iterations doesn't grow linearly with the size of 
 
 ### Linear Time Complexity (O(n)):
 
+In algorithms with linear time complexity, the time it takes to solve a problem grows linearly with the size of the input (n). This means that if you double the size of the input, the number of operations or iterations required will roughly double as well.
+
 ```ts
-// Example of O(n) complexity (Linear Search)
-function linearSearch(arr: number[], target: number): number | null {
+function sumArrayElements(arr: number[]): number {
+    let sum = 0;
     for (let i = 0; i < arr.length; i++) {
-        if (arr[i] === target) {
-            return i;
-        }
+        sum += arr[i];
     }
-    return null;
+    return sum;
 }
 ```
 
-Linear search checks each element in the array one by one until it finds the target. The runtime grows linearly with the size of the array.
+* If arr has 10 elements, the function performs 10 iterations.
+* If arr has 20 elements, the function performs 20 iterations.
+* If arr has 100 elements, the function performs 100 iterations.
+
+As you can see, the number of operations scales in a linear fashion with the size of the input.
 
 ### Linearithmic Time Complexity (O(n log n)):
 
