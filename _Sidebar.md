@@ -1,0 +1,8 @@
+1. Searching algorithms
+   * [Linear Search](/SerhiyGuivan/study/wiki/Linear-Sort)
+   * [Binary Search](/SerhiyGuivan/study/wiki/Binary-Sort)
+1. Sorting Algorithms
+   * [Bubble Sort](/SerhiyGuivan/study/wiki/Bubble-Sort)
+   * [Selection Sort](/SerhiyGuivan/study/wiki/Selection-Sort)
+   * [Insertion Sort](/SerhiyGuivan/study/wiki/Insertion-Sort)
+   * [Merge Sort](/SerhiyGuivan/study/wiki/Merge-Sort)
