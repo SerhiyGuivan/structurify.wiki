@@ -44,8 +44,6 @@ function binarySearch(arr: number[], target: number): number | null {
 
 Binary search is a classic example of O(log n) complexity. It efficiently finds the position of a target element in a sorted array by repeatedly dividing the search space in half.
 
-Here's a visual representation:
-
 * If arr has 16 elements, binary search may take at most 4 iterations.
 * If arr has 32 elements, it may take at most 5 iterations.
 * If arr has 64 elements, it may take at most 6 iterations.
