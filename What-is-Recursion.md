@@ -8,7 +8,7 @@ function recursiveFunc() {
   recursiveFunc()
 }
 ```
-### The Three Parts of a Recursive Function
+**The Three Parts of a Recursive Function:**
 
 * *The function definition.*
 * *The base condition.*
