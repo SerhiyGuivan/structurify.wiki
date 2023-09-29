@@ -2,8 +2,8 @@
  
 1. Searching Algorithms
    * [What is Searching Algorithms](/SerhiyGuivan/study/wiki/What-is-Searching-Algorithms)
-   * [Linear Search](/SerhiyGuivan/study/wiki/Linear-Sort)
-   * [Binary Search](/SerhiyGuivan/study/wiki/Binary-Sort)
+   * [Linear Search](/SerhiyGuivan/study/wiki/Linear-Search)
+   * [Binary Search](/SerhiyGuivan/study/wiki/Binary-Search)
 1. Sorting Algorithms
    * [Bubble Sort](/SerhiyGuivan/study/wiki/Bubble-Sort)
    * [Selection Sort](/SerhiyGuivan/study/wiki/Selection-Sort)
