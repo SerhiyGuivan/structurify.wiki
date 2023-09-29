@@ -1,5 +1,5 @@
 1. Important algorithm concepts
- 
+   * [Big O Notation](/SerhiyGuivan/study/wiki/Big-O-Notation) 
 1. Searching Algorithms
    * [What is Searching Algorithms](/SerhiyGuivan/study/wiki/What-is-Searching-Algorithms)
    * [Linear Search](/SerhiyGuivan/study/wiki/Linear-Search)
