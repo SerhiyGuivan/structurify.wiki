@@ -17,7 +17,8 @@ Here are the steps:
 1. After each pass, the largest unsorted element will "bubble up" to the end of the array.
 1. Repeat steps 3 and 4 until no more swaps are made during a pass.
 1. The array is now sorted.
-1. Here is the TypeScript code for the non-optimized version:
+
+Here is the TypeScript code for the non-optimized version:
 
 ```ts
 function bubbleSortNonOptimized(arr: number[]): number[] {
