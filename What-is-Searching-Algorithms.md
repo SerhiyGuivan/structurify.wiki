@@ -4,7 +4,7 @@ There are various searching algorithms, each with its own characteristics and us
 
 1. **[Linear Search](/SerhiyGuivan/study/wiki/Linear-Search):** This is the simplest searching algorithm. It sequentially checks each element in the data structure (e.g., an array or list) until a match is found or the end of the data structure is reached. Linear search is easy to implement but not very efficient for large datasets.
 
-1. **Binary Search:** Binary search is used on sorted arrays or lists. It repeatedly divides the search interval in half until the target element is found or the interval becomes empty. It's highly efficient for sorted data as it eliminates half of the remaining elements with each comparison.
+1. **[Binary Search](/SerhiyGuivan/study/wiki/Binary-Search):** Binary search is used on sorted arrays or lists. It repeatedly divides the search interval in half until the target element is found or the interval becomes empty. It's highly efficient for sorted data as it eliminates half of the remaining elements with each comparison.
 
 1. **Hashing:** Hashing is a technique that uses a hash function to map keys to values. It provides constant-time (O(1)) average-case access to data, making it very efficient for large datasets. Hash tables are often used to implement this technique.
 
