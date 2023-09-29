@@ -18,6 +18,6 @@ There are several sorting algorithms that can be implemented in TypeScript, each
 
 1. **Counting Sort:** Counting sort is a non-comparative integer sorting algorithm that works by determining the number of elements that are less than each element in the input list.
 
-1.** Bucket Sort:** Bucket sort divides the input into a finite number of buckets and then sorts each bucket individually, often using another sorting algorithm or recursion.
+1. **Bucket Sort:** Bucket sort divides the input into a finite number of buckets and then sorts each bucket individually, often using another sorting algorithm or recursion.
 
 Each of these sorting algorithms has its own time and space complexity characteristics, which make them suitable for different scenarios depending on the size and nature of the data to be sorted. The choice of which sorting algorithm to use in TypeScript depends on the specific requirements of your application.
