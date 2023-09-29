@@ -5,6 +5,7 @@
    * [Linear Search](/SerhiyGuivan/study/wiki/Linear-Search)
    * [Binary Search](/SerhiyGuivan/study/wiki/Binary-Search)
 1. Sorting Algorithms
+   * [What is Sorting Algorithms](/SerhiyGuivan/study/wiki/What-is-Sorting-Algorithms)
    * [Bubble Sort](/SerhiyGuivan/study/wiki/Bubble-Sort)
    * [Selection Sort](/SerhiyGuivan/study/wiki/Selection-Sort)
    * [Insertion Sort](/SerhiyGuivan/study/wiki/Insertion-Sort)
