@@ -1,4 +1,7 @@
-1. Searching algorithms
+1. Important algorithm concepts
+ 
+1. Searching Algorithms
+   * [What is Searching Algorithms](/SerhiyGuivan/study/wiki/What-is-Searching-Algorithms)
    * [Linear Search](/SerhiyGuivan/study/wiki/Linear-Sort)
    * [Binary Search](/SerhiyGuivan/study/wiki/Binary-Sort)
 1. Sorting Algorithms
