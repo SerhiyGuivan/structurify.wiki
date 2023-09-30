@@ -1,4 +1,4 @@
-![image](https://github.com/SerhiyGuivan/study/assets/15158417/9219fede-a3e3-4806-ad0e-57a604b0c0dd)
+![image](https://github.com/SerhiyGuivan/study/assets/15158417/e2ca2cb0-d311-490a-9f9f-6d75a1b61fdf)
 
 **Recursion** is a programming pattern or concept embedded in many programming languages, and TypeScript (JavaScript) is not left out. It is a feature used in creating a function that keeps calling itself but with a smaller input every consecutive time until the code’s desired result from the start is achieved.
 
