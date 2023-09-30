@@ -1,38 +1,96 @@
-**Recursion** is a problem-solving technique in programming.
+**Recursion** is a programming pattern or concept embedded in many programming languages, and TypeScript (JavaScript) is not left out. It is a feature used in creating a function that keeps calling itself but with a smaller input every consecutive time until the code’s desired result from the start is achieved.
 
-A **recursive function** is a function that calls itself somewhere within the body of the function.
+This tends to keep a very clean slate of codes while providing solutions to multiple tasks of similar structure. A function that operates on the concept of recursion is called a recursive function.
+
+Below, is the syntax of a recursive function:
+
+```ts
+function recursion(counter: number) {
+    if (counter <= 0) { // Define your Base condition to stop recursion
+        return;
+    }
+
+    // Perform some action or logic here
+
+    // Recursive step: decrement the counter and call the function again
+    recursion(counter - 1);
+}
+
+// Start the recursion with an initial counter value
+recursion(5); // This will call recursion 5 times
+```
+
+As you can see, the **recursion** function calls itself within the body of the function. It will repeat calling itself until the desired output is achieved.
+
+So how do you tell the function when to stop calling itself? You do that using a **base condition.**
+
+### How TypeScript (JavaScript) Recursion works
+
+Recursion in TypeScript (JavaScript) works exactly as it does in other languages. To have a great understanding of how recursion works, let’s take a look at the makeup of the syntax of the recursive function above. There are three basic parts of that syntax that anyone writing a recursive function must provide. They are as follows:
+
+* The Function Declaration
+* The Base Case
+* The Recursive Call command.
+
+### The Function Declaration
+
+This is the part that declared the intended recursive function. It is done the same way the normal declaration of a new function is done in JavaScript. The declared function can take in arguments.
 
 ```js
-function recursiveFunc() {
-  // some code here... 
-  recursiveFunc()
+function recursion() {
+   // Perform some action or logic here
 }
 ```
-**The Three Parts of a Recursive Function:**
 
-* *The function definition.*
-* *The base condition.*
-* *The recursive call.*
+### The Base Case
 
-```js
-  function doSomething(n) {
-    if (n === 0) { // <= Base condition
-      console.log("TASK COMPLETED!")
-      return;
+This is the foundation of every recursive function. It is the basic unit of the initial problem to be solved when the problem is broken down into smaller tasks.
+
+It can also be viewed as the command that has the potential of terminating the recursion process if the set condition is true. Some base cases can be enveloped in an `if….else` statement.
+
+An example is thus below:
+
+```ts
+function recursion(i: number) {
+    // here is the base case
+    if (i <= 0) {
+        return;
     }
-    
-    console.log("I'm doing something.")
-  
-    doSomething(n - 1) // <= The recursive call
-  }
-  
-  doSomething(3)
+    // Other logic
+}
 ```
 
-When using a recursive function, **the base condition** is what lets the function know when to stop calling itself. Once the base condition is met, the recursion ends. Without the base condition, you will run into infinite recursion. Also, without a base condition, your function exceeds **the maximum call stack**.
+Once the stated base condition is met, the command with the return statement is executed.
 
-**The recursive call** is what handles the function calling itself again. On every iteration of a recursive call, the parameter will differ from that of the previous call. The function will keep calling itself until the new parameter satisfies the base condition.
+Also, without a base condition, your function exceeds the maximum call stack. You will run into the error shown below.
 
-### Recursion vs Loops
+![image](https://github.com/SerhiyGuivan/study/assets/15158417/b48589ba-f658-443f-9994-87d86365d09a)
 
-Recursion and loops work in similar ways. Every recursive function you write has an alternative solution with a loop.
+The Call Stack keeps track of what functions are currently running and the functions that are within them.
+
+The Call stack has a limit. And since a recursive function without a base condition will run infinitely, it exceeds the call stack's limit.
+
+The base condition provides a way to break out when the function gets the desired output.
+
+### The Recursion Call command.
+
+This command or argument is responsible for the trigger of the recursive calls. Also, this is the command that tackles the main essence of the problem you are trying to solve. It is any generic TypeScript (JavaScript) code, which depends on what the developer aims to achieve.
+
+When all these are put in place, you can now call the function to execute using the recursion() function. The full recursive function now looks like this;
+
+```ts
+function recursion(i: number) {
+    // Here is the base case
+    if (i <= 0) {
+        return;
+    }
+     
+    console.log(`My current number is ${i}`);
+    
+    // Here is the Recursion Call command.
+    recursion(i-1); 
+}
+
+recursion(5)
+```
+
