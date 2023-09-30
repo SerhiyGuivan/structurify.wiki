@@ -1,4 +1,8 @@
-Big O notation, often denoted as O(), is a mathematical notation used to analyse the performance of an algorithm. It specifically looks at the worst-case scenario of an algorithm.
+![image](https://github.com/SerhiyGuivan/study/assets/15158417/e9add296-6f6c-4e5a-961b-9fa715f7a4f5)
+
+Big O Notation is a very important computer science concept that all developers should understand, because If you don’t, you could end up writing some very inefficient functions at the wrong time, resulting in a poor performing program.
+
+Big O Notation is something that is taught to computer science students, so chances are, if you’re a self-taught developer (like myself), it’s something you won’t have come across in web dev courses.
 
 It tells us how long a function will take to execute or how much space in memory will be taken up as the input to that function approaches infinity (becomes very large).
 
