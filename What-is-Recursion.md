@@ -32,7 +32,7 @@ Recursion in TypeScript (JavaScript) works exactly as it does in other languages
 * The Base Case
 * The Recursive Call command.
 
-### The Function Declaration
+#### The Function Declaration
 
 This is the part that declared the intended recursive function. It is done the same way the normal declaration of a new function is done in JavaScript. The declared function can take in arguments.
 
@@ -42,7 +42,7 @@ function recursion() {
 }
 ```
 
-### The Base Case
+#### The Base Case
 
 This is the foundation of every recursive function. It is the basic unit of the initial problem to be solved when the problem is broken down into smaller tasks.
 
@@ -72,7 +72,7 @@ The Call stack has a limit. And since a recursive function without a base condit
 
 The base condition provides a way to break out when the function gets the desired output.
 
-### The Recursion Call command.
+#### The Recursion Call command.
 
 This command or argument is responsible for the trigger of the recursive calls. Also, this is the command that tackles the main essence of the problem you are trying to solve. It is any generic TypeScript (JavaScript) code, which depends on what the developer aims to achieve.
 
