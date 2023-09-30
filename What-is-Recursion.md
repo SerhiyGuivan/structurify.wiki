@@ -24,7 +24,25 @@ recursion(5); // This will call recursion 5 times
 
 As you can see, the **recursion** function calls itself within the body of the function. It will repeat calling itself until the desired output is achieved.
 
-So how do you tell the function when to stop calling itself? You do that using a **base condition.**
+### Why use Recursion
+
+One major factor that makes recursion stand out is that it gets complex tasks done in a few lines of code as opposed to when recursion is not employed. And this makes the codebase look simple and elegant thereby saving time and allowing the speedy accomplishment of jobs. While also eliminating chunky and bulky codebase.
+
+For instance, we can write a recursive function to calculate factorial numbers as seen in the example below:
+
+```ts
+function factorial(num: number): number {
+    if(num === 0){
+        return 1;
+    }
+    return num * factorial(num-1) 
+}
+
+console.log(factorial(20));
+```
+
+
+Although this example can be replicated with loops, it can get challenging when it involves large data. This is because the stack is used to store variables in recursions and not in loops.
 
 ### How TypeScript (JavaScript) Recursion works
 
@@ -95,4 +113,6 @@ function recursion(i: number) {
 
 recursion(5)
 ```
+
+
 
