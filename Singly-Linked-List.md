@@ -2,19 +2,20 @@
 
 ## Contents
 
-- [What is Singly Linked List](#What-is-Singly-Linked-List)
-- [Push](#push)
-- [Pop](#pop)
-- [Shift](#shift)
-- [Unshift](#unshift)
-- [Get](#get)
-- [Set](#set)
-- [Insert](#insert)
-- [Remove](#remove)
-- [Reverse](#reverse)
+- [What is Singly Linked List](#what-is-singly-linked-list)
+- [Implementation](#implementation)
+  * [Push](#push)
+  * [Pop](#pop)
+  * [Shift](#shift)
+  * [Unshift](#unshift)
+  * [Get](#get)
+  * [Set](#set)
+  * [Insert](#insert)
+  * [Remove](#remove)
+  * [Reverse](#reverse)
 - [Big O complexity](#big-o-complexity)
 
-### What is Singly Linked List
+## What is Singly Linked List
 
 Linked List, like arrays, is a linear data structure. It contains head, tail and length properties. As shown below, each element in linked list is a node, which has a value and a reference to next node, or if it’s tail, points to null.
 
@@ -24,7 +25,7 @@ For data insertion and deletion, arrays can be expensive. Linked list, on the ot
 
 There are different types of linked list, such as, singly linked list, doubly linked list and circular linked list. Since singly linked list is most common, let’s talk about singly linked list in JavaScript.
 
-***
+## Implementation
 
 To have a clear understanding of singly linked list, I’ll implement `SinglyLinkedList` class in TypeScript (JavaScript).
 
@@ -573,13 +574,10 @@ class SinglyLinkedList<T> {
 }
 ```
 
-### Big O complexity
+## Big O complexity
 
 <table><thead><tr><th>Method</th><th>Time Complexity</th><th>Space Complexity</th></tr></thead><tbody><tr><td>push(val)</td><td>O(1)</td><td>O(1)</td></tr><tr><td>pop()</td><td>O(n) (worst case)</td><td>O(1)</td></tr><tr><td>shift()</td><td>O(1)</td><td>O(1)</td></tr><tr><td>unshift(val)</td><td>O(1)</td><td>O(1)</td></tr><tr><td>get(index)</td><td>O(n) (worst case)</td><td>O(1)</td></tr><tr><td>set(index, val)</td><td>O(n) (worst case)</td><td>O(1)</td></tr><tr><td>insert(index, val)</td><td>O(n) (worst case)</td><td>O(1)</td></tr><tr><td>remove(index)</td><td>O(n) (worst case)</td><td>O(1)</td></tr><tr><td>reverse()</td><td>O(n) (worst case)</td><td>O(1)</td></tr></tbody></table>
 
-
-
-
-
+In practice, singly linked lists are particularly useful when you need fast insertions and deletions at the beginning of the list (constant time complexity) and when you don't require direct access to elements by index. 
 
 
