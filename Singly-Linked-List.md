@@ -1,5 +1,21 @@
 ![image](https://github.com/SerhiyGuivan/study/assets/15158417/e4463148-ff32-4987-9d5a-fdcf9c7971ed)
 
+## Contents
+
+- [What is Singly Linked List](#What-is-Singly-Linked-List)
+- [Push](#push)
+- [Pop](#pop)
+- [Shift](#shift)
+- [Unshift](#unshift)
+- [Get](#get)
+- [Set](#set)
+- [Insert](#insert)
+- [Remove](#remove)
+- [Reverse](#reverse)
+- [Big O complexity](#big-o-complexity)
+
+### What is Singly Linked List
+
 Linked List, like arrays, is a linear data structure. It contains head, tail and length properties. As shown below, each element in linked list is a node, which has a value and a reference to next node, or if it’s tail, points to null.
 
 Why do we need linked list if we have arrays?
