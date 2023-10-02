@@ -580,4 +580,7 @@ class SinglyLinkedList<T> {
 
 In practice, singly linked lists are particularly useful when you need fast insertions and deletions at the beginning of the list (constant time complexity) and when you don't require direct access to elements by index. 
 
+## More About
+
+* [Singly Linked List in JavaScript] (https://medium.com/swlh/singly-linked-list-in-javascript-a0e58d045561)
 
