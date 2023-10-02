@@ -14,6 +14,7 @@
   * [Remove](#remove)
   * [Reverse](#reverse)
 - [Big O complexity](#big-o-complexity)
+- [More About](#More-About)
 
 ## What is Singly Linked List
 
@@ -582,5 +583,5 @@ In practice, singly linked lists are particularly useful when you need fast inse
 
 ## More About
 
-* [Singly Linked List in JavaScript] (https://medium.com/swlh/singly-linked-list-in-javascript-a0e58d045561)
+* [Singly Linked List in JavaScript](https://medium.com/swlh/singly-linked-list-in-javascript-a0e58d045561)
 
