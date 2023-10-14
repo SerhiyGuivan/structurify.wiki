@@ -13,4 +13,4 @@
    * [Insertion Sort](/SerhiyGuivan/study/wiki/Insertion-Sort)
    * [Merge Sort](/SerhiyGuivan/study/wiki/Merge-Sort)
 1. Data Structures
-   * [Singly Linked List](/SerhiyGuivan/study/wiki/Singly-Linked-List)
+   * [Singly Linked List](/SerhiyGuivan/study/wiki/Singly-Linked-List) (Ready)
