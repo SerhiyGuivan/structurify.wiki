@@ -1,6 +1,14 @@
-Sorting algorithms are algorithms used to rearrange a collection of items or elements in a specific order. The goal of sorting is to organize the elements in a way that makes it easier to search for specific items or to facilitate other operations that require elements to be in a particular order, such as binary search or displaying data in a human-readable format.
-
 <img src="https://github.com/SerhiyGuivan/study/assets/15158417/7ca89044-98e1-42c4-80a3-344791380bc8" width="600"/>
+
+Sorting is the process of arranging data in a meaningful way, for instance, converting a list of elements into ascending or descending order.
+
+For example, given a list of numbers (17, 3, 44, 6, 9), the list after sorting is (3, 6, 9, 17, 44). You may have carried out sorting when arranging papers in alphabetical order or arranging envelopes to have ascending zip codes (as required for bulk mailings).
+
+The challenge of sorting is that a program can’t “see” the entire list to know where to move an element. Instead, a program is limited to simpler steps, typically observing or swapping just two elements at a time. So sorting just by swapping values is an important part of sorting algorithms.
+
+Sorting algorithms are widely used in a broad variety of applications. We can reduce the complexity of a problem whereby searching for a value is faster in a sorted array than in an unsorted array. We can find duplicates easily in a sorted array and make raw data meaningful and easier to analyze. We use sorting algorithms to display a list of items in the UI in a meaningful way, like emails or blog posts from newest to oldest, a list of products from the cheapest to the most expensive, or a list of books with reviews from five starts to one, etc.
+
+There are many different sorting algorithms to help you sort data, each with its strengths and weaknesses. For example, some sorting algorithms work best in specific situations, like if an inerrable object is nearly sorted. Basic operations used in sorting algorithms are comparisons, copy or swap, and recursion is often used to
 
 There are several sorting algorithms that can be implemented in TypeScript, each with its own advantages and disadvantages in terms of time complexity and space complexity. Some of the commonly used sorting algorithms in TypeScript include:
 
