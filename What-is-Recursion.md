@@ -1,6 +1,6 @@
 ![image](https://github.com/SerhiyGuivan/study/assets/15158417/e2ca2cb0-d311-490a-9f9f-6d75a1b61fdf)
 
-**Recursion** is a programming pattern or concept embedded in many programming languages, and TypeScript (JavaScript) is not left out. It is a feature used in creating a function that keeps calling itself but with a smaller input every consecutive time until the code’s desired result from the start is achieved.
+**Recursion** is a fundamental programming pattern or concept present in numerous programming languages, and TypeScript (JavaScript) is not left out. This programming technique involves the creation of a function that repeatedly calls itself, each time with a reduced input, until the desired result specified in the code is achieved from the initial invocation. Recursion is a powerful tool that simplifies complex problems by breaking them down into smaller, more manageable subproblems, ultimately contributing to more elegant and concise code solutions.
 
 This tends to keep a very clean slate of codes while providing solutions to multiple tasks of similar structure. A function that operates on the concept of recursion is called a recursive function.
 
